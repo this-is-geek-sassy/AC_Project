@@ -1,0 +1,5 @@
+cipher,platform,variant,unknown_bits,keys_tested,seconds,keys_per_sec,found_key
+aes128,cpu,cpu_baseline,20,1048576,0.299823,3.49731e+06,0xa55a12343fffffff
+aes128,gpu,gpu0_baseline,20,1048576,0.355829,2.94686e+06,0xa55a12343fffffff
+aes128,gpu,gpu1_optimized,20,1048576,0.345273,3.03695e+06,0xa55a12343fffffff
+aes128,gpu,gpu2_optimized+ilp,20,1048576,0.345659,3.03355e+06,0xa55a12343fffffff

@@ -1,0 +1,1 @@
+/usr/bin/g++-12 @CMakeFiles/bench.dir/objects1.rsp CMakeFiles/bench.dir/cmake_device_link.o -o bench @CMakeFiles/bench.dir/linkLibs.rsp -L"/usr/local/cuda/targets/x86_64-linux/lib/stubs" -L"/usr/local/cuda/targets/x86_64-linux/lib"
